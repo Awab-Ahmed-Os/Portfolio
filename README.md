@@ -74,7 +74,7 @@ The site is hosted for free on GitHub Pages:
 
 Awab Ahmed Osman Mohamed
 
-- Email: awabahmed987@gmail.com
+- Email: awab.ah.osman@gmail.com
 - LinkedIn: https://www.linkedin.com/in/awab-ahmed-720b743a7/
 - GitHub: https://github.com/AwabAhmed-Os
 
